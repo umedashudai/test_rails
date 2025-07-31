@@ -70,7 +70,7 @@ ruby "3.2.2" # or 3.2.8 if that's what you installed
 gem "rails",           "8.0.2"
 gem "sassc-rails",     "2.1.2"
 gem "sprockets-rails", "3.4.2"
-gem "importmap-rails", "1.1.5"
+gem "importmap-rails", "2.2.2"
 gem "turbo-rails",     "1.4.0"
 gem "stimulus-rails",  "1.2.1"
 gem "jbuilder",        "2.11.5"
